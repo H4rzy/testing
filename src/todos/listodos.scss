@@ -1,0 +1,39 @@
+.list-todo-container
+{
+    button
+    {
+        cursor: pointer;
+    }
+
+    .add-todo
+    {
+        .add-todo{
+            margin: 0 10px;;
+        }
+        
+        width: 400px;
+        margin: 0 auto;
+    }
+
+    
+    .list-todo-content
+    {
+        &:first-child
+        {
+            border-top: 1px solid grey;
+        }
+        .todo-child
+        {
+            height: 40px;
+            border-bottom: 1px solid grey;
+            margin: 10px;
+        }
+
+
+        
+        .edit
+        {
+            margin: 0 10px;
+        }
+    }
+}
